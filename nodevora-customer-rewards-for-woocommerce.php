@@ -3,7 +3,7 @@
  * Plugin Name: Nodevora Customer Rewards for WooCommerce
  * Description: Reward repeat purchases with points customers can use for WooCommerce discounts.
  * Plugin URI: https://wordpress.org/plugins/nodevora-customer-rewards-for-woocommerce/
- * Version: 4.8.6
+ * Version: 4.8.7
  * Author: Ahmed Ghanem
  * Author URI: https://profiles.wordpress.org/ahmedxy/
  * License: GPLv2 or later
@@ -14,13 +14,13 @@
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 8.2
- * WC tested up to: 11.2
+ * WC tested up to: 11.3.1
  *
  * @package Nodevora
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; }
-define( 'NODEVORA_VERSION', '4.8.6' );
+define( 'NODEVORA_VERSION', '4.8.7' );
 define( 'NODEVORA_FILE', __FILE__ );
 foreach ( array( 'store', 'engine', 'settings', 'commerce', 'admin', 'backup' ) as $nodevora_module ) {
 	require_once __DIR__ . '/includes/class-nodevora-' . $nodevora_module . '.php';

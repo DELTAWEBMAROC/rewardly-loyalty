@@ -2,9 +2,9 @@
 Contributors: ahmedxy
 Tags: woocommerce, loyalty, reward points, points and rewards, loyalty program
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.8.6
+Stable tag: 4.8.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -166,6 +166,9 @@ Yes. Nodevora Customer Rewards includes shortcodes that can be used for flexible
 7. Design controls and loyalty shortcodes.
 
 == Changelog ==
+
+= 4.8.7 =
+* Confirmed compatibility with WordPress 7.2 and WooCommerce 11.3.1.
 
 = 4.8.6 =
 * Improved frontend and admin interface design.

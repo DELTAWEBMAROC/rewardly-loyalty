@@ -23,6 +23,10 @@ Install Nodevora Customer Rewards for WooCommerce, activate it with WooCommerce,
 
 Requirements: WordPress 6.4 or later, PHP 7.4 or later, and WooCommerce 8.2 or later.
 
+## What's New in 4.8.7
+
+* Confirmed compatibility with WordPress 7.2 and WooCommerce 11.3.1.
+
 ## What's New in 4.8.6
 
 * Improved frontend and admin interface design.
